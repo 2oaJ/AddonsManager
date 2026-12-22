@@ -1,3 +1,6 @@
+.vs/
+bin/
 build/
 obj/
 *.sln
+AddonsManager/resources/exports/AddonsManager.Contract.dll
